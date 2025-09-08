@@ -1,0 +1,38 @@
+{
+  "name": "genius-cli",
+  "version": "0.0.1",
+  "description": "灵活配置的脚手架",
+  "main": "dist/main.ts",
+  "type": "module",
+  "bin": {
+    "genius-cli": "dist/main.js"
+  },
+  "scripts": {
+    "build": "tsc && node scripts/build.js",
+    "build:tsc": "tsc",
+    "dev": "tsx src/main.ts",
+    "start": "node dist/main.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "cli",
+    "vue",
+    "node"
+  ],
+  "author": "wanglinglei",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/ejs": "^3.1.5",
+    "@types/fs-extra": "^11.0.4",
+    "@types/node": "^24.3.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "chalk": "^5.6.0",
+    "ejs": "^3.1.10",
+    "execa": "^9.6.0",
+    "fs-extra": "^11.3.1",
+    "inquirer": "^12.9.4"
+  }
+}
